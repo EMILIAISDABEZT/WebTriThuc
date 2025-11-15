@@ -1,0 +1,101 @@
+{
+  "ga": "co_thit_ga",
+  "thit_ga": "co_thit_ga",
+  "uc_ga": "co_thit_ga",
+  "dui_ga": "co_thit_ga",
+  "thit": "co_thit_lon",
+
+  "heo": ["co_thit_heo", "co_thit_lon"],
+  "lon": ["co_thit_heo", "co_thit_lon"],
+  "thit_heo": ["co_thit_heo", "co_thit_lon"],
+  "thit_lon": ["co_thit_heo", "co_thit_lon"],
+  "ba_chi": ["co_thit_heo", "co_thit_lon"],
+
+  "bo": "co_thit_bo",
+  "thit_bo": "co_thit_bo",
+
+  "tom": "co_tom",
+  "tom_tuoi": "co_tom",
+  "tom_kho": "co_tom",
+
+  "muc": "co_muc",
+  "ca": "co_ca",
+  "ca_ro": "co_ca",
+  "ca_tram": "co_ca",
+  "ca_hoi": "co_ca",
+
+  "cua": "co_cua",
+  "gach_cua": "co_gach_cua",
+
+  "trung": "co_trung",
+  "trung_ga": "co_trung",
+  "trung_vit": "co_trung",
+
+  "rau_muong": "co_rau_muong",
+  "rau_denh": "co_rau_denh",
+  "rau_ngot": "co_rau_ngot",
+  "rau_que": "co_rau_que",
+  "rau_thom": "co_rau_thom",
+  "mong_toi": "co_mong_to",
+  "rau_mong_toi": "co_mong_to",
+
+  "toi": "co_toi",
+  "hanh": "co_hanh",
+  "hanh_tay": "co_hanh_tay",
+  "sa": "co_sa",
+  "ot": "co_ot",
+  "ot_chuong": "co_ot",
+
+  "gai": "co_gung",
+  "gung": "co_gung",
+  "gai_tuoi": "co_gung",
+
+  "nghe": "co_nghe",
+  "me": "co_me",
+  "muoi": "co_muoi",
+  "duong": "co_duong",
+  "tieu": "co_tieu",
+  "tieu_den": "co_tieu_den",
+
+  "mam": "co_mam",
+  "nuoc_mam": "co_mam",
+  "mam_tom": "co_mam_tom",
+  "sa_te": "co_xa_te",
+  "ca_ri": "co_ca_ri",
+
+  "dua": "co_dua",
+  "du_du": "co_du_du",
+  "ca_chua": "co_ca_chua",
+  "bi_do": "co_bi_do",
+  "dau_phong": "co_dau_phong",
+  "dau_xanh": "co_dau_xanh",
+
+  "ga_ri": "co_gao",
+  "gao": "co_gao",
+  "com": "co_com",
+  "bun": "co_bun",
+  "pho": "co_banh_pho",
+  "mi": "co_mi",
+  "chao": "co_chao",
+  "xoi": "co_xoi",
+
+  "pate": "co_pate",
+  "xiu_mai": "co_xiu_mai",
+  "moc": "co_moc",
+  "thit_bam": "co_thit_bam",
+
+  "banh_my": "co_banh_my",
+  "banh_pho": "co_banh_pho",
+  "banh_trang": "co_banh_trang",
+  "banh_cuon": "co_banh_cuon",
+  "banh_bot_loc": "co_banh_bot_loc",
+  "banh_xeo": "co_banh_xeo",
+  "banh_beo": "co_banh_beo",
+
+  "dau_an": "co_dau_an",
+  "dau": "co_dau_an",
+  "bot_ngot": "co_bot_ngot",
+  "giam": "co_giam",
+
+  "xe": "co_xe"
+}
